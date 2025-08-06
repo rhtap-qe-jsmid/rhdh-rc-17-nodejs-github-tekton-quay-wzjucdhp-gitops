@@ -1,0 +1,13 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+commonLabels:         
+  tssc/gitops: rhdh-rc-17-nodejs-github-tekton-quay-wzjucdhp 
+  janus-idp.io/tekton: rhdh-rc-17-nodejs-github-tekton-quay-wzjucdhp
+  backstage.io/kubernetes-id: rhdh-rc-17-nodejs-github-tekton-quay-wzjucdhp
+  backstage.io/kubernetes-namespace: tssc-app 
+  app.kubernetes.io/part-of: rhdh-rc-17-nodejs-github-tekton-quay-wzjucdhp
+resources:
+  - ci-tekton.yaml
+  - application-dev.yaml
+  - application-stage.yaml
+  - application-prod.yaml

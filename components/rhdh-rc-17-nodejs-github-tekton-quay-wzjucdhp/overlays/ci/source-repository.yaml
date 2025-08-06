@@ -1,0 +1,6 @@
+apiVersion: "pipelinesascode.tekton.dev/v1alpha1"
+kind: Repository
+metadata:
+  name: rhdh-rc-17-nodejs-github-tekton-quay-wzjucdhp-repository
+spec:
+  url: https://github.com/rhtap-qe-jsmid/rhdh-rc-17-nodejs-github-tekton-quay-wzjucdhp
