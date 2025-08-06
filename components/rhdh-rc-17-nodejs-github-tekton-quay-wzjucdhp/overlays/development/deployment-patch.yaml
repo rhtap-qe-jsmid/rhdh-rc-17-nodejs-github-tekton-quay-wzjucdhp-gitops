@@ -1,16 +1,16 @@
 apiVersion: apps/v1
 kind: Deployment
-metadata:   
-  annotations:  
+metadata:
+  annotations:
     tad.gitops.set/image: ".spec.template.spec.containers[0].image"
     tad.gitops.get/image: ".spec.template.spec.containers[0].image"
     tad.gitops.set/replicas: ".spec.replicas"
-    tad.gitops.get/replicas: ".spec.replicas" 
+    tad.gitops.get/replicas: ".spec.replicas"
   name: rhdh-rc-17-nodejs-github-tekton-quay-wzjucdhp
 spec:
-  replicas: 1 
-  template: 
+  replicas: 1
+  template:
     spec:
       containers:
-      - image: quay.io/redhat-appstudio/dance-bootstrap-app:latest
-        name: container-image  
+        - image: quay.io/jsmid/rhdh-rc-17-nodejs-github-tekton-quay-wzjucdhp:c277bcc65c59d23cb5335fb7c6e32fae2ef31fd2@sha256:7377b4de12b9f6f978b55a843104759b6bed976459852f53f5c56a230ba10316
+          name: container-image
